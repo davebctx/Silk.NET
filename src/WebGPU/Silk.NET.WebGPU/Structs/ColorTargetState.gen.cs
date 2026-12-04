@@ -24,7 +24,7 @@ namespace Silk.NET.WebGPU
             ChainedStruct* nextInChain = null,
             TextureFormat? format = null,
             BlendState* blend = null,
-            ulong? writeMask = null
+            Silk.NET.WebGPU.ColorWriteMask? writeMask = null
         ) : this()
         {
             if (nextInChain is not null)
@@ -67,6 +67,6 @@ namespace Silk.NET.WebGPU
         [NativeName("Type", "WGPUColorWriteMask")]
         [NativeName("Type.Name", "WGPUColorWriteMask")]
         [NativeName("Name", "writeMask")]
-        public ulong WriteMask;
+        public Silk.NET.WebGPU.ColorWriteMask WriteMask;
     }
 }

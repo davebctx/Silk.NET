@@ -22,8 +22,8 @@ namespace Silk.NET.WebGPU.Extensions.WGPU
         public InstanceExtras
         (
             ChainedStruct? chain = null,
-            ulong? backends = null,
-            ulong? flags = null,
+            Silk.NET.WebGPU.Extensions.WGPU.InstanceBackend? backends = null,
+            Silk.NET.WebGPU.Extensions.WGPU.InstanceFlag? flags = null,
             Dx12Compiler? dx12ShaderCompiler = null,
             Gles3MinorVersion? gles3MinorVersion = null,
             GLFenceBehaviour? glFenceBehaviour = null,
@@ -105,12 +105,12 @@ namespace Silk.NET.WebGPU.Extensions.WGPU
         [NativeName("Type", "WGPUInstanceBackend")]
         [NativeName("Type.Name", "WGPUInstanceBackend")]
         [NativeName("Name", "backends")]
-        public ulong Backends;
+        public Silk.NET.WebGPU.Extensions.WGPU.InstanceBackend Backends;
 
         [NativeName("Type", "WGPUInstanceFlag")]
         [NativeName("Type.Name", "WGPUInstanceFlag")]
         [NativeName("Name", "flags")]
-        public ulong Flags;
+        public Silk.NET.WebGPU.Extensions.WGPU.InstanceFlag Flags;
 
         [NativeName("Type", "WGPUDx12Compiler")]
         [NativeName("Type.Name", "WGPUDx12Compiler")]

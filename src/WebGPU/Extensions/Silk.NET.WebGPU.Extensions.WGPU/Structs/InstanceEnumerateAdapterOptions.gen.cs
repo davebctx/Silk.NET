@@ -22,7 +22,7 @@ namespace Silk.NET.WebGPU.Extensions.WGPU
         public InstanceEnumerateAdapterOptions
         (
             ChainedStruct* nextInChain = null,
-            ulong? backends = null
+            Silk.NET.WebGPU.Extensions.WGPU.InstanceBackend? backends = null
         ) : this()
         {
             if (nextInChain is not null)
@@ -45,6 +45,6 @@ namespace Silk.NET.WebGPU.Extensions.WGPU
         [NativeName("Type", "WGPUInstanceBackend")]
         [NativeName("Type.Name", "WGPUInstanceBackend")]
         [NativeName("Name", "backends")]
-        public ulong Backends;
+        public Silk.NET.WebGPU.Extensions.WGPU.InstanceBackend Backends;
     }
 }

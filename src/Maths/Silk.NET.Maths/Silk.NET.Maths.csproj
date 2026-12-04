@@ -1,8 +1,11 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
     <PropertyGroup>
-        <TargetFrameworks>netstandard2.0;netstandard2.1;netcoreapp3.1;net5.0;net7.0-android</TargetFrameworks>
-        <TargetFrameworks Condition="!$([MSBuild]::IsOsPlatform('Linux'))">$(TargetFrameworks);net7.0-ios</TargetFrameworks>
+        <TargetFrameworks>netstandard2.0;netstandard2.1;netcoreapp3.1;net5.0</TargetFrameworks>
+        <!-- The mobile targets need the .NET android / ios workloads: only with SilkMobileTargets=true (this fork is
+             built as source by desktop projects, which don't have them) -->
+        <TargetFrameworks Condition="'$(SilkMobileTargets)' == 'true'">$(TargetFrameworks);net7.0-android</TargetFrameworks>
+        <TargetFrameworks Condition="'$(SilkMobileTargets)' == 'true' And !$([MSBuild]::IsOsPlatform('Linux'))">$(TargetFrameworks);net7.0-ios</TargetFrameworks>
         <Nullable>enable</Nullable>
         <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
         <GenerateDocumentationFile>true</GenerateDocumentationFile>

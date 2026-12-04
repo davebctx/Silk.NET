@@ -3160,6 +3160,13 @@
                     "WGPUShaderStageFlags": "Silk.NET.WebGPU.ShaderStage",
                     "WGPUTextureUsageFlags": "Silk.NET.WebGPU.TextureUsage",
                     "WGPUInstanceBackendFlags": "Silk.NET.WebGPU.Extensions.WGPU.InstanceBackend",
+                    "WGPUColorWriteMask": "Silk.NET.WebGPU.ColorWriteMask",
+                    "WGPUBufferUsage": "Silk.NET.WebGPU.BufferUsage",
+                    "WGPUMapMode": "Silk.NET.WebGPU.MapMode",
+                    "WGPUShaderStage": "Silk.NET.WebGPU.ShaderStage",
+                    "WGPUTextureUsage": "Silk.NET.WebGPU.TextureUsage",
+                    "WGPUInstanceBackend": "Silk.NET.WebGPU.Extensions.WGPU.InstanceBackend",
+                    "WGPUInstanceFlag": "Silk.NET.WebGPU.Extensions.WGPU.InstanceFlag",
                     "WGPUBool": "Silk.NET.Core.Bool32"
                 },
                 {

@@ -22,7 +22,7 @@ namespace Silk.NET.WebGPU.Extensions.WGPU
         public ShaderSourceGLSL
         (
             ChainedStruct? chain = null,
-            ulong? stage = null,
+            Silk.NET.WebGPU.ShaderStage? stage = null,
             StringView? code = null,
             uint? defineCount = null,
             ShaderDefine* defines = null
@@ -63,7 +63,7 @@ namespace Silk.NET.WebGPU.Extensions.WGPU
         [NativeName("Type", "WGPUShaderStage")]
         [NativeName("Type.Name", "WGPUShaderStage")]
         [NativeName("Name", "stage")]
-        public ulong Stage;
+        public Silk.NET.WebGPU.ShaderStage Stage;
 
         [NativeName("Type", "WGPUStringView")]
         [NativeName("Type.Name", "WGPUStringView")]

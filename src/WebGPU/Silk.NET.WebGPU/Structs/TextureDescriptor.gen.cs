@@ -23,7 +23,7 @@ namespace Silk.NET.WebGPU
         (
             ChainedStruct* nextInChain = null,
             StringView? label = null,
-            ulong? usage = null,
+            Silk.NET.WebGPU.TextureUsage? usage = null,
             TextureDimension? dimension = null,
             Extent3D? size = null,
             TextureFormat? format = null,
@@ -98,7 +98,7 @@ namespace Silk.NET.WebGPU
         [NativeName("Type", "WGPUTextureUsage")]
         [NativeName("Type.Name", "WGPUTextureUsage")]
         [NativeName("Name", "usage")]
-        public ulong Usage;
+        public Silk.NET.WebGPU.TextureUsage Usage;
 
         [NativeName("Type", "WGPUTextureDimension")]
         [NativeName("Type.Name", "WGPUTextureDimension")]

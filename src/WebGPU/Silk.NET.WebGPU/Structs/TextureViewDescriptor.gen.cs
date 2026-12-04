@@ -30,7 +30,7 @@ namespace Silk.NET.WebGPU
             uint? baseArrayLayer = null,
             uint? arrayLayerCount = null,
             TextureAspect? aspect = null,
-            ulong? usage = null
+            Silk.NET.WebGPU.TextureUsage? usage = null
         ) : this()
         {
             if (nextInChain is not null)
@@ -133,6 +133,6 @@ namespace Silk.NET.WebGPU
         [NativeName("Type", "WGPUTextureUsage")]
         [NativeName("Type.Name", "WGPUTextureUsage")]
         [NativeName("Name", "usage")]
-        public ulong Usage;
+        public Silk.NET.WebGPU.TextureUsage Usage;
     }
 }

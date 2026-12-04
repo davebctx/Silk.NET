@@ -10,14 +10,14 @@ using Silk.NET.Core.Attributes;
 namespace Silk.NET.WebGPU
 {
     [NativeName("Name", "WGPUErrorFilter")]
-    public enum ErrorFilter : int
+    public enum ErrorFilter : uint
     {
         [NativeName("Name", "WGPUErrorFilter_Validation")]
-        Validation = 0x0,
+        Validation = 0x1,
         [NativeName("Name", "WGPUErrorFilter_OutOfMemory")]
-        OutOfMemory = 0x1,
+        OutOfMemory = 0x2,
         [NativeName("Name", "WGPUErrorFilter_Internal")]
-        Internal = 0x2,
+        Internal = 0x3,
         [NativeName("Name", "WGPUErrorFilter_Force32")]
         Force32 = 0x7FFFFFFF,
     }

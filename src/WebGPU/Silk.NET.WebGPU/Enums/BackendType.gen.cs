@@ -10,7 +10,7 @@ using Silk.NET.Core.Attributes;
 namespace Silk.NET.WebGPU
 {
     [NativeName("Name", "WGPUBackendType")]
-    public enum BackendType : int
+    public enum BackendType : uint
     {
         [NativeName("Name", "WGPUBackendType_Undefined")]
         Undefined = 0x0,

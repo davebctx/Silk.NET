@@ -10,7 +10,7 @@ using Silk.NET.Core.Attributes;
 namespace Silk.NET.WebGPU
 {
     [NativeName("Name", "WGPUPowerPreference")]
-    public enum PowerPreference : int
+    public enum PowerPreference : uint
     {
         [NativeName("Name", "WGPUPowerPreference_Undefined")]
         Undefined = 0x0,

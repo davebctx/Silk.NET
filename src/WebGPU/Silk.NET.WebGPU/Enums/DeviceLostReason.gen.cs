@@ -10,12 +10,16 @@ using Silk.NET.Core.Attributes;
 namespace Silk.NET.WebGPU
 {
     [NativeName("Name", "WGPUDeviceLostReason")]
-    public enum DeviceLostReason : int
+    public enum DeviceLostReason : uint
     {
         [NativeName("Name", "WGPUDeviceLostReason_Unknown")]
         Unknown = 0x1,
         [NativeName("Name", "WGPUDeviceLostReason_Destroyed")]
         Destroyed = 0x2,
+        [NativeName("Name", "WGPUDeviceLostReason_CallbackCancelled")]
+        CallbackCancelled = 0x3,
+        [NativeName("Name", "WGPUDeviceLostReason_FailedCreation")]
+        FailedCreation = 0x4,
         [NativeName("Name", "WGPUDeviceLostReason_Force32")]
         Force32 = 0x7FFFFFFF,
     }

@@ -10,7 +10,7 @@ using Silk.NET.Core.Attributes;
 namespace Silk.NET.WebGPU
 {
     [NativeName("Name", "WGPUStoreOp")]
-    public enum StoreOp : int
+    public enum StoreOp : uint
     {
         [NativeName("Name", "WGPUStoreOp_Undefined")]
         Undefined = 0x0,

@@ -10,7 +10,7 @@ using Silk.NET.Core.Attributes;
 namespace Silk.NET.WebGPU
 {
     [NativeName("Name", "WGPUTextureViewDimension")]
-    public enum TextureViewDimension : int
+    public enum TextureViewDimension : uint
     {
         [Obsolete("Deprecated in favour of \"DimensionUndefined\"")]
         [NativeName("Name", "WGPUTextureViewDimension_Undefined")]

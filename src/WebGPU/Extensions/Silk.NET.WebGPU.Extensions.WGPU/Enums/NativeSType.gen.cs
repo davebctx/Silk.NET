@@ -10,28 +10,30 @@ using Silk.NET.Core.Attributes;
 namespace Silk.NET.WebGPU.Extensions.WGPU
 {
     [NativeName("Name", "WGPUNativeSType")]
-    public enum NativeSType : int
+    public enum NativeSType : uint
     {
         [NativeName("Name", "WGPUSType_DeviceExtras")]
         STypeDeviceExtras = 0x30001,
-        [NativeName("Name", "WGPUSType_RequiredLimitsExtras")]
-        STypeRequiredLimitsExtras = 0x30002,
-        [NativeName("Name", "WGPUSType_PipelineLayoutExtras")]
-        STypePipelineLayoutExtras = 0x30003,
-        [NativeName("Name", "WGPUSType_ShaderModuleGLSLDescriptor")]
-        STypeShaderModuleGlsldescriptor = 0x30004,
-        [NativeName("Name", "WGPUSType_SupportedLimitsExtras")]
-        STypeSupportedLimitsExtras = 0x30005,
+        [NativeName("Name", "WGPUSType_NativeLimits")]
+        STypeNativeLimits = 0x30002,
+        [NativeName("Name", "WGPUSType_ShaderSourceGLSL")]
+        STypeShaderSourceGlsl = 0x30003,
         [NativeName("Name", "WGPUSType_InstanceExtras")]
-        STypeInstanceExtras = 0x30006,
+        STypeInstanceExtras = 0x30004,
         [NativeName("Name", "WGPUSType_BindGroupEntryExtras")]
-        STypeBindGroupEntryExtras = 0x30007,
+        STypeBindGroupEntryExtras = 0x30005,
         [NativeName("Name", "WGPUSType_BindGroupLayoutEntryExtras")]
-        STypeBindGroupLayoutEntryExtras = 0x30008,
+        STypeBindGroupLayoutEntryExtras = 0x30006,
         [NativeName("Name", "WGPUSType_QuerySetDescriptorExtras")]
-        STypeQuerySetDescriptorExtras = 0x30009,
+        STypeQuerySetDescriptorExtras = 0x30007,
         [NativeName("Name", "WGPUSType_SurfaceConfigurationExtras")]
-        STypeSurfaceConfigurationExtras = 0x3000A,
+        STypeSurfaceConfigurationExtras = 0x30008,
+        [NativeName("Name", "WGPUSType_SurfaceSourceSwapChainPanel")]
+        STypeSurfaceSourceSwapChainPanel = 0x30009,
+        [NativeName("Name", "WGPUSType_PrimitiveStateExtras")]
+        STypePrimitiveStateExtras = 0x3000A,
+        [NativeName("Name", "WGPUSType_SamplerDescriptorExtras")]
+        STypeSamplerDescriptorExtras = 0x3000B,
         [NativeName("Name", "WGPUNativeSType_Force32")]
         NativeSTypeForce32 = 0x7FFFFFFF,
     }

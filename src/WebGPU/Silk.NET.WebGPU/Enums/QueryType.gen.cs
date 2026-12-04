@@ -10,12 +10,12 @@ using Silk.NET.Core.Attributes;
 namespace Silk.NET.WebGPU
 {
     [NativeName("Name", "WGPUQueryType")]
-    public enum QueryType : int
+    public enum QueryType : uint
     {
         [NativeName("Name", "WGPUQueryType_Occlusion")]
-        Occlusion = 0x0,
+        Occlusion = 0x1,
         [NativeName("Name", "WGPUQueryType_Timestamp")]
-        Timestamp = 0x1,
+        Timestamp = 0x2,
         [NativeName("Name", "WGPUQueryType_Force32")]
         Force32 = 0x7FFFFFFF,
     }

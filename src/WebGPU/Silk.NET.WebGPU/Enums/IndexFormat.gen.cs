@@ -10,7 +10,7 @@ using Silk.NET.Core.Attributes;
 namespace Silk.NET.WebGPU
 {
     [NativeName("Name", "WGPUIndexFormat")]
-    public enum IndexFormat : int
+    public enum IndexFormat : uint
     {
         [NativeName("Name", "WGPUIndexFormat_Undefined")]
         Undefined = 0x0,

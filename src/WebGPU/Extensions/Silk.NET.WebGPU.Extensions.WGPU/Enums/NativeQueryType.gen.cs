@@ -10,7 +10,7 @@ using Silk.NET.Core.Attributes;
 namespace Silk.NET.WebGPU.Extensions.WGPU
 {
     [NativeName("Name", "WGPUNativeQueryType")]
-    public enum NativeQueryType : int
+    public enum NativeQueryType : uint
     {
         [NativeName("Name", "WGPUNativeQueryType_PipelineStatistics")]
         PipelineStatistics = 0x30000,

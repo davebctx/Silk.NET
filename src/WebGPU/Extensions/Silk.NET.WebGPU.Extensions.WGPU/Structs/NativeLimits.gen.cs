@@ -21,30 +21,63 @@ namespace Silk.NET.WebGPU.Extensions.WGPU
     {
         public NativeLimits
         (
-            uint? maxPushConstantSize = null,
-            uint? maxNonSamplerBindings = null
+            ChainedStruct? chain = null,
+            uint? maxNonSamplerBindings = null,
+            uint? maxBindingArrayElementsPerShaderStage = null,
+            uint? maxBindingArraySamplerElementsPerShaderStage = null,
+            uint? maxMultiviewViewCount = null
         ) : this()
         {
-            if (maxPushConstantSize is not null)
+            if (chain is not null)
             {
-                MaxPushConstantSize = maxPushConstantSize.Value;
+                Chain = chain.Value;
             }
 
             if (maxNonSamplerBindings is not null)
             {
                 MaxNonSamplerBindings = maxNonSamplerBindings.Value;
             }
+
+            if (maxBindingArrayElementsPerShaderStage is not null)
+            {
+                MaxBindingArrayElementsPerShaderStage = maxBindingArrayElementsPerShaderStage.Value;
+            }
+
+            if (maxBindingArraySamplerElementsPerShaderStage is not null)
+            {
+                MaxBindingArraySamplerElementsPerShaderStage = maxBindingArraySamplerElementsPerShaderStage.Value;
+            }
+
+            if (maxMultiviewViewCount is not null)
+            {
+                MaxMultiviewViewCount = maxMultiviewViewCount.Value;
+            }
         }
 
 
-        [NativeName("Type", "uint32_t")]
-        [NativeName("Type.Name", "uint32_t")]
-        [NativeName("Name", "maxPushConstantSize")]
-        public uint MaxPushConstantSize;
+        [NativeName("Type", "WGPUChainedStruct")]
+        [NativeName("Type.Name", "WGPUChainedStruct")]
+        [NativeName("Name", "chain")]
+        public ChainedStruct Chain;
 
         [NativeName("Type", "uint32_t")]
         [NativeName("Type.Name", "uint32_t")]
         [NativeName("Name", "maxNonSamplerBindings")]
         public uint MaxNonSamplerBindings;
+
+        [NativeName("Type", "uint32_t")]
+        [NativeName("Type.Name", "uint32_t")]
+        [NativeName("Name", "maxBindingArrayElementsPerShaderStage")]
+        public uint MaxBindingArrayElementsPerShaderStage;
+
+        [NativeName("Type", "uint32_t")]
+        [NativeName("Type.Name", "uint32_t")]
+        [NativeName("Name", "maxBindingArraySamplerElementsPerShaderStage")]
+        public uint MaxBindingArraySamplerElementsPerShaderStage;
+
+        [NativeName("Type", "uint32_t")]
+        [NativeName("Type.Name", "uint32_t")]
+        [NativeName("Name", "maxMultiviewViewCount")]
+        public uint MaxMultiviewViewCount;
     }
 }

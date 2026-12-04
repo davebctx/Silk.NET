@@ -10,7 +10,7 @@ using Silk.NET.Core.Attributes;
 namespace Silk.NET.WebGPU.Extensions.WGPU
 {
     [NativeName("Name", "WGPUGles3MinorVersion")]
-    public enum Gles3MinorVersion : int
+    public enum Gles3MinorVersion : uint
     {
         [NativeName("Name", "WGPUGles3MinorVersion_Automatic")]
         Automatic = 0x0,

@@ -3053,15 +3053,13 @@
         {
             "profileName": "webgpu",
             "sources": [
-                "build/submodules/webgpu-headers/webgpu.h",
-                "build/submodules/wgpu-native/ffi/wgpu.h",
-                "build/submodules/dawn/out/Debug/gen/include/dawn/dawn-webgpu.h"
+                "build/submodules/wgpu-native/ffi/webgpu-headers/webgpu.h",
+                "build/submodules/wgpu-native/ffi/wgpu.h"
             ],
             "mode": "Clang",
             "cacheDir": "build/cache",
             "cacheKey": "webgpu",
             "controlDescriptors": [
-                "convert-windows-only",
                 "no-pre-2.17-obsolete-enums",
                 "typemap-native"
             ],
@@ -3077,17 +3075,18 @@
                     "-Wno-ignored-pragma-intrinsic",
                     "-Wno-nonportable-include-path",
                     "-Wno-pragma-pack",
-                    "-I$windowsSdkIncludes",
+                    "-nostdinc++",
+                    "-isysroot",
+                    "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk",
                     "-Ibuild/submodules/wgpu-native/ffi/webgpu-headers"
                 ],
                 "traverse": [
-                    "build/submodules/webgpu-headers/*.h",
-                    "build/submodules/wgpu-native/*.h"
+                    "build/submodules/wgpu-native/ffi/webgpu-headers/*.h",
+                    "build/submodules/wgpu-native/ffi/*.h"
                 ],
                 "classes": {
                     "webgpu.h": "[Core]WebGPU",
-                    "wgpu.h": "[WGPU:WebGPU]Wgpu",
-                    "dawn-webgpu.h": "[Dawn:WebGPU]Dawn"
+                    "wgpu.h": "[WGPU:WebGPU]Wgpu"
                 }
             },
             "exclude": [],

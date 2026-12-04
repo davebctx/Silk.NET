@@ -10,16 +10,18 @@ using Silk.NET.Core.Attributes;
 namespace Silk.NET.WebGPU
 {
     [NativeName("Name", "WGPUSamplerBindingType")]
-    public enum SamplerBindingType : int
+    public enum SamplerBindingType : uint
     {
+        [NativeName("Name", "WGPUSamplerBindingType_BindingNotUsed")]
+        BindingNotUsed = 0x0,
         [NativeName("Name", "WGPUSamplerBindingType_Undefined")]
-        Undefined = 0x0,
+        Undefined = 0x1,
         [NativeName("Name", "WGPUSamplerBindingType_Filtering")]
-        Filtering = 0x1,
+        Filtering = 0x2,
         [NativeName("Name", "WGPUSamplerBindingType_NonFiltering")]
-        NonFiltering = 0x2,
+        NonFiltering = 0x3,
         [NativeName("Name", "WGPUSamplerBindingType_Comparison")]
-        Comparison = 0x3,
+        Comparison = 0x4,
         [NativeName("Name", "WGPUSamplerBindingType_Force32")]
         Force32 = 0x7FFFFFFF,
     }

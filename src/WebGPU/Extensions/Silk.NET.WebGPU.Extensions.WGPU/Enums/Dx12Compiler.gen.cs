@@ -10,7 +10,7 @@ using Silk.NET.Core.Attributes;
 namespace Silk.NET.WebGPU.Extensions.WGPU
 {
     [NativeName("Name", "WGPUDx12Compiler")]
-    public enum Dx12Compiler : int
+    public enum Dx12Compiler : uint
     {
         [NativeName("Name", "WGPUDx12Compiler_Undefined")]
         Undefined = 0x0,

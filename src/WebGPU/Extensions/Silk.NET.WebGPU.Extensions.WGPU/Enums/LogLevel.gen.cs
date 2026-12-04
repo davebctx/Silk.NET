@@ -10,7 +10,7 @@ using Silk.NET.Core.Attributes;
 namespace Silk.NET.WebGPU.Extensions.WGPU
 {
     [NativeName("Name", "WGPULogLevel")]
-    public enum LogLevel : int
+    public enum LogLevel : uint
     {
         [NativeName("Name", "WGPULogLevel_Off")]
         Off = 0x0,

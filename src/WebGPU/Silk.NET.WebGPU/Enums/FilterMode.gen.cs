@@ -10,12 +10,14 @@ using Silk.NET.Core.Attributes;
 namespace Silk.NET.WebGPU
 {
     [NativeName("Name", "WGPUFilterMode")]
-    public enum FilterMode : int
+    public enum FilterMode : uint
     {
+        [NativeName("Name", "WGPUFilterMode_Undefined")]
+        Undefined = 0x0,
         [NativeName("Name", "WGPUFilterMode_Nearest")]
-        Nearest = 0x0,
+        Nearest = 0x1,
         [NativeName("Name", "WGPUFilterMode_Linear")]
-        Linear = 0x1,
+        Linear = 0x2,
         [NativeName("Name", "WGPUFilterMode_Force32")]
         Force32 = 0x7FFFFFFF,
     }

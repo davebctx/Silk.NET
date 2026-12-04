@@ -10,7 +10,7 @@ using Silk.NET.Core.Attributes;
 namespace Silk.NET.WebGPU.Extensions.WGPU
 {
     [NativeName("Name", "WGPUPipelineStatisticName")]
-    public enum PipelineStatisticName : int
+    public enum PipelineStatisticName : uint
     {
         [NativeName("Name", "WGPUPipelineStatisticName_VertexShaderInvocations")]
         VertexShaderInvocations = 0x0,

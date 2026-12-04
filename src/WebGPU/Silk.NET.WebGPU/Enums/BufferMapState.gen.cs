@@ -10,14 +10,14 @@ using Silk.NET.Core.Attributes;
 namespace Silk.NET.WebGPU
 {
     [NativeName("Name", "WGPUBufferMapState")]
-    public enum BufferMapState : int
+    public enum BufferMapState : uint
     {
         [NativeName("Name", "WGPUBufferMapState_Unmapped")]
-        Unmapped = 0x0,
+        Unmapped = 0x1,
         [NativeName("Name", "WGPUBufferMapState_Pending")]
-        Pending = 0x1,
+        Pending = 0x2,
         [NativeName("Name", "WGPUBufferMapState_Mapped")]
-        Mapped = 0x2,
+        Mapped = 0x3,
         [NativeName("Name", "WGPUBufferMapState_Force32")]
         Force32 = 0x7FFFFFFF,
     }

@@ -10,7 +10,7 @@ using Silk.NET.Core.Attributes;
 namespace Silk.NET.WebGPU
 {
     [NativeName("Name", "WGPUCompositeAlphaMode")]
-    public enum CompositeAlphaMode : int
+    public enum CompositeAlphaMode : uint
     {
         [NativeName("Name", "WGPUCompositeAlphaMode_Auto")]
         Auto = 0x0,

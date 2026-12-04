@@ -10,14 +10,14 @@ using Silk.NET.Core.Attributes;
 namespace Silk.NET.WebGPU
 {
     [NativeName("Name", "WGPUCompilationMessageType")]
-    public enum CompilationMessageType : int
+    public enum CompilationMessageType : uint
     {
         [NativeName("Name", "WGPUCompilationMessageType_Error")]
-        Error = 0x0,
+        Error = 0x1,
         [NativeName("Name", "WGPUCompilationMessageType_Warning")]
-        Warning = 0x1,
+        Warning = 0x2,
         [NativeName("Name", "WGPUCompilationMessageType_Info")]
-        Info = 0x2,
+        Info = 0x3,
         [NativeName("Name", "WGPUCompilationMessageType_Force32")]
         Force32 = 0x7FFFFFFF,
     }
